@@ -1,0 +1,11 @@
+{
+  "window": 14,
+  "minimum": 7,
+  "decline": 2.5,
+  "sigma": 2,
+  "low": 4,
+  "low_days": 3,
+  "social_drop": 2,
+  "withdrawal_days": 3,
+  "absence_days": 2
+}

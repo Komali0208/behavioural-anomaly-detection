@@ -1,0 +1,19 @@
+{
+  "Sudden decline": {
+    "matched": 20,
+    "total": 20
+  },
+  "Sustained low": {
+    "matched": 20,
+    "total": 20
+  },
+  "Withdrawal": {
+    "matched": 20,
+    "total": 20
+  },
+  "Absence": {
+    "matched": 20,
+    "total": 20
+  },
+  "control_alerts": 0
+}
